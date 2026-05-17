@@ -1,0 +1,26 @@
+# System files
+.DS_Store
+
+# Build directories
+.build/
+HardwareMonitor.app/
+
+# Swift build artifacts
+.xcbuild/
+DerivedData/
+
+# Xcode
+*.pbxuser
+*.xccheckout
+*.xcuserstate
+*.xcworkspacedata
+xcuserdata/
+
+# SPM dependencies
+Package.resolved
+
+# Local environment
+.env
+
+# Debug symbols
+*.dSYM
